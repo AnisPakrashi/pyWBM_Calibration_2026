@@ -28,10 +28,13 @@ warnings.filterwarnings("ignore", category=RuntimeWarning)
 warnings.filterwarnings("ignore", category=ConvergenceWarning)
 
 
-basedir = "/storage/work/avp6357/pyWBM/notebooks/Calibrate"
+# the common directory with all folders and subfolders
+basedir = "........."
+#/storage/work/avp6357/pyWBM/notebooks/Calibrate
 
-# Set working directory
-mydir = "/storage/work/avp6357/pyWBM/notebooks/Calibrate/Discrepancy (no data)"
+# Set working directory (the sub folder specific to this scenario)
+mydir = "......."
+# /storage/work/avp6357/pyWBM/notebooks/Calibrate/Discrepancy (no data)
 os.chdir(mydir)
 
 # 1. Set a fixed seed for Python's built-in random module
