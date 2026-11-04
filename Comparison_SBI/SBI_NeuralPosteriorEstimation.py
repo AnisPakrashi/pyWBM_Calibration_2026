@@ -25,7 +25,8 @@ warnings.filterwarnings("ignore", category=RuntimeWarning)
 warnings.filterwarnings("ignore", category=ConvergenceWarning)
 
 # Set working directory
-mydir = "/storage/work/avp6357/pyWBM/notebooks/Calibrate/Comparisons"
+mydir = "..........."
+#/storage/work/avp6357/pyWBM/notebooks/Calibrate/Comparisons
 os.chdir(mydir)
 
 # 1. Set a fixed seed for Python's built-in random module
@@ -53,9 +54,9 @@ import matplotlib.pyplot as plt
 from pywbm.water_balance_jax import *
 
 
-# Read forcing data from the pyWBM input directory
-input_dir = "/storage/group/pches/default/users/dcl5300/pyWBM_input_data/"
-
+# Read forcing data from the pyWBM input directory, where all data and forcings are stored, necessary to run simulator (attached as a drive link here)
+input_dir = "..........."
+#/storage/group/pches/default/users/dcl5300/pyWBM_input_data/
 
 forcing_data = "nldas"
 ds_forcing = xr.open_dataset(f"{input_dir}/{forcing_data}_forcing.nc")
