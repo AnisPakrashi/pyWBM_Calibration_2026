@@ -29,10 +29,13 @@ warnings.filterwarnings("ignore", category=RuntimeWarning)
 warnings.filterwarnings("ignore", category=ConvergenceWarning)
 
 
-basedir = "/storage/work/avp6357/pyWBM/notebooks/Calibrate"
+# the common directory with all folders and subfolders
+basedir = "........."
+#/storage/work/avp6357/pyWBM/notebooks/Calibrate
 
-# Set working directory
-mydir = "/storage/work/avp6357/pyWBM/notebooks/Calibrate/Data"
+# Set working directory (the sub folder specific to this scenario)
+mydir = "......."
+# /storage/work/avp6357/pyWBM/notebooks/Calibrate/Data
 os.chdir(mydir)
 
 # 1. Set a fixed seed for Python's built-in random module
@@ -363,7 +366,8 @@ def log_likelihood(theta, Z_red, K_mat, kappa, sigma2_epsilon):
 
  ### SMAP DATA ###
 
- data_file = xr.open_dataset("/storage/group/pches/default/users/avp6357/SMAP/SMAP_soilmoisture_vars_2016_2022_d.nc")
+ data_file = xr.open_dataset(".......")   #call from location where the SMAP data is stored
+#/storage/group/pches/default/users/avp6357/SMAP/SMAP_soilmoisture_vars_2016_2022_d.nc
 
  data = data_file["sm_rootzone"].resample({"time":"QE-MAR"}).mean()
 
