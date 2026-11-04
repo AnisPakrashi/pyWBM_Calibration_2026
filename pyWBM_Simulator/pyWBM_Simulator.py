@@ -13,9 +13,9 @@ from pywbm.water_balance_jax import *
 # ### Read climate data
 
 
-# Read forcing data from the pyWBM input directory
+# Read forcing data from the input directory where we have the data stored on the soil moisture model (here attached as a link in README)
 
-input_dir = "/storage/group/pches/default/users/dcl5300/pyWBM_input_data/"
+input_dir = "........."
 
 forcing_data = "nldas"
 ds_forcing = xr.open_dataset(f"{input_dir}/{forcing_data}_forcing.nc")
@@ -81,7 +81,7 @@ np.max(ds_params["awCap"]),np.min(ds_params["awCap"]),np.max(ds_params["wiltingp
 
 
 import os
-basedir = "/storage/work/avp6357/pyWBM/notebooks/Calibrate"
+basedir = "......"          # the base directory which contains all the folders and subfolders
 
 np.random.seed(123)  # fix the seed for reproducibility
 
